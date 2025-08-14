@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "DocScanner",
+    "slug": "doc-scanner",
+    "version": "1.0.0",
+    "scheme": "docscanner",
+    "orientation": "portrait",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Ứng dụng cần quyền truy cập camera để quét tài liệu.",
+        "NSPhotoLibraryAddUsageDescription": "Ứng dụng cần quyền lưu ảnh vào thư viện để lưu tài liệu đã quét."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    }
+  }
+}
